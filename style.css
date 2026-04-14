@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #0f172a);
+    color: white;
+}
+
+.container {
+    width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(30, 58, 138, 0.3);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 40px;
+}
+
+h2 {
+    margin: 0;
+    color: #60a5fa; 
+    font-size: 20px;
+}
+
+.subject {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #60a5fa;
+}
+
+.calculate {
+    background: #2563eb;
+}
+
+.calculate:hover {
+    background: #3b82f6;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 15px;
+}
+
+#selectedSubjects {
+    margin-top: 10px;
+    font-size: 14px;
+    background: rgba(255,255,255,0.05);
+    padding: 10px;
+    border-radius: 8px;
+}
